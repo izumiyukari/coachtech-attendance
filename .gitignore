@@ -1,0 +1,18 @@
+# Docker Data
+/docker/mysql/data/*
+!/docker/mysql/data/.gitkeep
+docker-compose.override.yml
+
+# Laravel (src)
+/src/.env
+/src/vendor/
+/src/node_modules/
+/src/public/storage
+/src/storage/*.key
+/src/.phpunit.cache
+/src/.phpunit.result.cache
+
+# OS & IDE
+.DS_Store
+/.idea/
+/.vscode/
