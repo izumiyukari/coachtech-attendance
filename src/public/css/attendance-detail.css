@@ -1,0 +1,166 @@
+/* 詳細画面 */
+.detail-card {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 0 auto 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eee;
+    width: 60%;
+}
+
+.detail-row {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #eee;
+    min-height: 70px;
+    padding: 0 40px;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    width: 30%;
+    min-width: 240px;
+    padding: 15px 20px;
+    font-weight: bold;
+    color: #555;
+    text-align: left;
+}
+
+.detail-content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.detail-value {
+    flex: 1;
+    padding: 20px 20px;
+    display: flex;
+    text-align: left;
+    justify-content: flex-start;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+.detail-note {
+    flex: 1;
+    padding: 15px 20px;
+    width: 80%;
+    margin-top: 10px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.detail-value .year {
+    margin-right: 180px;
+}
+
+.separator {
+    margin: 0 30px;
+    color: #888;
+    font-weight: bold;
+}
+
+.detail-note input,
+.detail-note textarea {
+    border: 1px solid #ccc;
+    background: #fff;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.detail-note textarea {
+    width: 100%;
+    min-height: 80px;
+    resize: none;
+    display: block;
+}
+
+.inline-inputs {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.inline-inputs input {
+    width: 120px;
+    height: 36px;
+    font-size: 16px;
+    padding: 4px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+    background-color: #fff;
+}
+
+input:disabled,
+textarea:disabled {
+    background-color: #eee;
+    color: #999;
+    cursor: not-allowed;
+}
+
+.time-text {
+    display: inline-block;
+    width: 120px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.text-display {
+    display: block;
+    width: 100%;
+    min-width: 100px;
+    word-break: break-all;
+    text-align: left;
+    font-weight: bold;
+    font-size: 15px;
+    margin-left: 20px;
+}
+
+.error-container {
+    line-height: 1.2;
+    padding-left: 10px;
+    margin-bottom: 4px;
+}
+
+.button-area {
+    margin: 5px auto 0;
+    text-align: right;
+    width: 60%;
+}
+
+.pending-message {
+    margin: 10px 0 0;
+    text-align: right;
+    color: red;
+    font-size: 14px;
+}
+
+.submit-button {
+    background-color: #000;
+    color: #fff;
+    padding: 12px 50px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 4px;
+    transition: opacity 0.2s;
+}
+
+.submit-button:hover {
+    opacity: 0.8;
+}
+
+.disabled-button {
+    background-color: #ccc;
+    color: #fff;
+    cursor: not-allowed;
+    border: none;
+}

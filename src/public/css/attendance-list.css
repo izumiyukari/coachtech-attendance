@@ -1,0 +1,109 @@
+/* 一覧画面 */
+.month-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px 40px;
+    border-radius: 8px;
+    margin: 0 auto 40px;
+    width: 60%;
+}
+
+.month-nav a {
+    text-decoration: none;
+    color: gray;
+    font-weight: bold;
+}
+
+.month {
+    font-weight: bold;
+}
+
+.table-card {
+    width: 60%;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.attendance-table {
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: transparent;
+    table-layout: fixed;
+}
+
+.attendance-table tr:hover {
+    background-color: #fafafa;
+}
+
+.attendance-table th {
+    background-color: #fff !important;
+    color: gray;
+    padding: 10px;
+    font-weight: bold;
+    border-bottom: 4px solid #eee;
+}
+
+.attendance-table td {
+    color: gray;
+    padding: 10px;
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    font-weight: bold;
+}
+
+.tab-area {
+    width: 60%;
+    margin: 60px auto 40px;
+    padding-left: 40px;
+    border-bottom: 2px solid black;
+    text-align: left;
+}
+
+.tab-area a {
+    margin-right: 100px;
+    padding: 10px 0;
+    text-decoration: none;
+    color: #000;
+    display: inline-block;
+}
+
+.tab-area a.active {
+    font-weight: bold;
+}
+
+.detail-button {
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+button.detail-button {
+    background: none;
+    border: none;
+    padding: 0;
+    font: inherit;
+}
+
+.csv-button-container{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.csv-button {
+    margin-right: 300px;
+    padding: 10px 30px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}

@@ -1,0 +1,66 @@
+/* 打刻画面 */
+.attendance-index-container {
+    text-align: center;
+    padding: 100px 0;
+    margin: 0 auto;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.status {
+    display: inline-block;
+    background-color: #d3d3d3;
+    color: #555;
+    padding: 5px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.date {
+    font-size: 2rem;
+    margin: 20px 0;
+}
+
+.time {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 30px 0;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.attendance__button,
+.break__button {
+    padding: 15px 60px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+.attendance__button {
+    background-color: black;
+    color: white;
+}
+
+.break__button {
+    background-color: white;
+    color: black;
+}
+
+.finish-message {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px 0;
+    color: #333;
+}
